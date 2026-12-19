@@ -53,3 +53,6 @@ In the repository, open **Settings → Pages**. Under **Build and deployment**, 
 
 ## Author
 Add your name, SRN/USN and department details before submission.
+
+## Project Status
+Version 1.0 - Initial project completed.
